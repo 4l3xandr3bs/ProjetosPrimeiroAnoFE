@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"> <!-- Define a codificação de caracteres para a página -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Garante que a página seja exibida corretamente em dispositivos móveis -->
+    <title>Exemplo de Position</title> <!-- Título da página, que aparece na aba do navegador -->
+    <style>
+        /* Estilos para a classe .box */
+        .box {
+            width: 100px; /* Define a largura da caixa */
+            height: 100px; /* Define a altura da caixa */
+            background-color: lightblue; /* Define a cor de fundo da caixa */
+            margin: 20px; /* Define o espaço fora da borda da caixa */
+            padding: 10px; /* Define o espaço dentro da borda da caixa */
+            border: 2px solid blue; /* Define a borda da caixa, com cor e espessura */
+            position: relative; /* Define o posicionamento como relativo */
+            top: 20px; /* Move a caixa 20px para baixo em relação à sua posição original */
+            left: 20px; /* Move a caixa 20px para a direita em relação à sua posição original */
+        }
+
+        /* Estilos para a classe .box2 */
+        .box2 {
+            width: 150px; /* Define a largura da caixa maior */
+            height: 150px; /* Define a altura da caixa maior */
+            background-color: lightgreen; /* Define a cor de fundo da caixa maior */
+            margin: 40px; /* Define o espaço fora da borda da caixa maior */
+            padding: 20px; /* Define o espaço dentro da borda da caixa maior */
+            border: 2px solid green; /* Define a borda da caixa maior, com cor e espessura */
+            position: absolute; /* Define o posicionamento como absoluto */
+            top: 50px; /* Posiciona a caixa a 50px do topo do seu primeiro antecessor posicionado */
+            right: 50px; /* Posiciona a caixa a 50px da direita do seu primeiro antecessor posicionado */
+        }
+
+        .box3 {
+            width: 150px; /* Define a largura da caixa maior */
+            height: 150px; /* Define a altura da caixa maior */
+            background-color: lightgoldenrodyellow; /* Define a cor de fundo da caixa maior */
+            margin: 40px; /* Define o espaço fora da borda da caixa maior */
+            padding: 20px; /* Define o espaço dentro da borda da caixa maior */
+            border: 2px solid yellow; /* Define a borda da caixa maior, com cor e espessura */
+            position: relative; /* Define o posicionamento como absoluto */
+            top: 50px; /* Posiciona a caixa a 50px do topo do seu primeiro antecessor posicionado */
+            right: 50px; /* Posiciona a caixa a 50px da direita do seu primeiro antecessor posicionado */
+        }
+
+
+        /* Estilos para a classe .container */
+        .container {
+            position: relative; /* Define o container como o antecessor posicionado */
+            display: flex; /* Usa o modelo de layout flexível */
+            flex-wrap: wrap; /* Permite que os itens se reorganizem em várias linhas, se necessário */
+            justify-content: center; /* Centraliza os itens dentro do container */
+            height: 300px; /* Define uma altura fixa para o container */
+            background-color: lightgray; /* Define uma cor de fundo para o container */
+        }
+
+        /* Estilos para um elemento com position: fixed */
+        .fixed-box {
+            width: 100px; /* Define a largura da caixa */
+            height: 100px; /* Define a altura da caixa */
+            background-color: lightcoral; /* Define a cor de fundo da caixa */
+            position: fixed; /* Define o posicionamento como fixo */
+            bottom: 20px; /* Posiciona a caixa a 20px do fundo da janela */
+            right: 20px; /* Posiciona a caixa a 20px da direita da janela */
+            border: 2px solid red; /* Define a borda da caixa, com cor e espessura */
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Position</h1> <!-- Título principal da página -->
+    <div class="container"> <!-- Container para agrupar as caixas -->
+        <div class="box">Box 1</div> <!-- Caixa 1 com position: relative -->
+        <div class="box2">Box 2</div> <!-- Caixa 2 com position: absolute -->
+        <div class="box3">Box 3</div> <!-- Caixa 3 com position: relative -->
+    </div>
+    <div class="fixed-box">Fixed Box</div> <!-- Caixa com position: fixed -->
+</body>
+</html>

@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  margin: 50px;
+  padding: 25px;
+  width: 39cm;
+  background-color: rgb(170, 170, 170);
+  font-style:Arial;
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  text-align: center;
+  
+}
+body {
+  font-style: Arial;
+  background-color: rgb(241, 241, 241);
+  padding: 0;
+  color: rgb(0, 0, 0);
+}
+h2 {
+  background-color: rgb(120, 120, 120);
+}
+section {
+  margin: 90px;
+  color: rgb(0, 0, 0);
+}
+footer {
+  font-style: Arial;
+  background-color: rgb(54, 54, 54);
+  padding: 25px;
+
+}
+time{
+  font-style: Arial;
+  padding: 19px;
+
+}

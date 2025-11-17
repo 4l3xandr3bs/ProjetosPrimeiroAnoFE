@@ -1,0 +1,102 @@
+/* Reset básico */
+* {
+    margin: 0;
+    /* Remove a margem padrão de todos os elementos */
+    padding: 0;
+    /* Remove o preenchimento padrão de todos os elementos */
+    box-sizing: border-box;
+    /* Define o box-sizing para incluir bordas e padding no tamanho total dos elementos */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    /* Define a fonte padrão do corpo do documento */
+    line-height: 1.6;
+    /* Define a altura da linha para melhorar a legibilidade */
+    background-color: #f4f4f4;
+    /* Define a cor de fundo do corpo do documento */
+    color: #333;
+    /* Define a cor do texto */
+    display: flex;
+    /* Define o corpo como um container flexível */
+    flex-direction: column;
+    /* Organiza os filhos do corpo em coluna */
+    min-height: 100vh;
+    /* Garante que o corpo tenha no mínimo a altura da viewport */
+}
+
+header {
+    background: #333;
+    /* Define a cor de fundo do cabeçalho */
+    color: #fff;
+    /* Define a cor do texto no cabeçalho */
+    padding: 1rem 0;
+    /* Adiciona espaço interno ao redor do conteúdo do cabeçalho */
+    text-align: center;
+    /* Alinha o texto no centro do cabeçalho */
+}
+
+nav {
+    background: #444;
+    /* Define a cor de fundo da barra de navegação */
+    color: #fff;
+    /* Define a cor do texto na barra de navegação */
+    padding: 1rem;
+    /* Adiciona espaço interno ao redor do conteúdo da navegação */
+    text-align: center;
+    /* Alinha o texto no centro da barra de navegação */
+}
+
+nav ul {
+    list-style: none;
+    /* Remove os marcadores da lista de navegação */
+}
+
+nav ul li {
+    display: inline;
+    /* Exibe os itens da lista em linha */
+    margin: 0 10px;
+    /* Adiciona espaço entre os itens da lista */
+}
+
+nav ul li a {
+    color: #fff;
+    /* Define a cor dos links de navegação */
+    text-decoration: none;
+    /* Remove o sublinhado dos links */
+}
+
+main {
+    flex: 1;
+    /* Permite que o main cresça para preencher o espaço disponível */
+    padding: 2rem;
+    /* Adiciona espaço interno ao redor do conteúdo principal */
+    max-width: 800px;
+    /* Define a largura máxima do conteúdo principal */
+    margin: auto;
+    /* Centraliza o conteúdo principal */
+    background: #fff;
+    /* Define a cor de fundo do conteúdo principal */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Adiciona uma sombra suave ao redor do conteúdo principal */
+}
+
+section {
+    margin-bottom: 2rem;
+    /* Adiciona espaço abaixo de cada seção */
+}
+
+footer {
+    background: #333;
+    /* Define a cor de fundo do rodapé */
+    color: #fff;
+    /* Define a cor do texto no rodapé */
+    text-align: center;
+    /* Alinha o texto no centro do rodapé */
+    padding: 1rem 0;
+    /* Adiciona espaço interno ao redor do conteúdo do rodapé */
+    position: relative;
+    /* Define o posicionamento do rodapé como relativo */
+    width: 100%;
+    /* Garante que o rodapé ocupe toda a largura disponível */
+}
